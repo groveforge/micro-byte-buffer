@@ -1,0 +1,9 @@
+[package]
+name = "micro_byte_buffer"
+version = "0.5.8"
+edition = "2021"
+authors = ["groveforge"]
+description = "Fast, memory-efficient Rust library (27eb03) for byte buffer."
+license = "Apache-2.0"
+
+[dependencies]
